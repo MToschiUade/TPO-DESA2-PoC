@@ -1,0 +1,22 @@
+{
+  "name": "modulo-4-comedor",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@9.0.0",
+  "scripts": {
+    "dev": "pnpm --filter @comedor/app dev",
+    "build": "pnpm --filter @comedor/app build",
+    "preview": "pnpm --filter @comedor/app preview",
+    "typecheck": "pnpm --filter @comedor/app typecheck"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*",
+    "tools/*"
+  ],
+  "devDependencies": {
+    "typescript": "^5.6.2",
+    "eslint": "^9.11.0",
+    "prettier": "^3.3.3"
+  }
+}
